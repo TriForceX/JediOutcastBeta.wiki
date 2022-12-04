@@ -1,8 +1,8 @@
 # Jedi Outcast Beta
 
-This repository contains the first version of the game **v1.02a** and the previous versions **v0.56**, **v0.55** and **v0.54**
+This repository contains the first version of the game and the previous versions **v0.56**, **v0.55** and **v0.54**
 
-- For **1.02a** you must be in the latest commit **deb6db7**
+- For **1.00** _(AKA: 1.02a)_ you must be in the latest commit **deb6db7**
   - Use: `git reset --hard deb6db7`
 - For **0.56** you must be in the commit **b2f9cf6**
   - Use: `git reset --hard b2f9cf6`
